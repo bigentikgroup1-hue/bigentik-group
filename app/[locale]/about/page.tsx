@@ -3,6 +3,7 @@ import { CTASection } from '@/components/shared/CTASection';
 import { getTranslator, Locale } from '@/lib/i18n';
 import Image from 'next/image';
 import { AnimatedCounter } from '@/components/shared/AnimatedCounter';
+import { FounderQuote } from '@/components/about/FounderQuote';
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const resolvedParams = await params;
   const locale = resolvedParams.locale;
@@ -86,9 +87,11 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               </div>
               <div className="lg:col-span-6 order-2 lg:order-2 flex justify-center">
                 <div className="border-l-4 border-coffee-intense pl-6 md:pl-12 py-4">
-                  <blockquote className="font-headline text-2xl leading-relaxed mb-8 break-words text-balance">
-                    {t('about.founder1.quote')}
-                  </blockquote>
+                  <FounderQuote
+                    quote={t('about.founder1.quote')}
+                    readMoreLabel={t('about.founders.read_more')}
+                    readLessLabel={t('about.founders.read_less')}
+                  />
                   <div className="flex items-center gap-4">
                     <div className="w-12 h-px bg-outline"></div>
                     <div>
@@ -106,9 +109,11 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 order-2 lg:order-1 flex justify-center">
                 <div className="border-r-4 border-coffee-intense pr-6 md:pr-12 py-4 text-right">
-                  <blockquote className="font-headline text-2xl leading-relaxed mb-8 break-words text-balance">
-                    {t('about.founder2.quote')}
-                  </blockquote>
+                  <FounderQuote
+                    quote={t('about.founder2.quote')}
+                    readMoreLabel={t('about.founders.read_more')}
+                    readLessLabel={t('about.founders.read_less')}
+                  />
                   <div className="flex items-center justify-end gap-4">
                     <div>
                       <p className="font-semibold uppercase tracking-widest text-sm">

@@ -137,10 +137,12 @@
     },
     "founders": {
       "subtitle": "Leadership",
-      "title": "Fondateurs"
+      "title": "Fondateurs",
+      "read_more": "Voir plus",
+      "read_less": "Voir moins"
     },
     "founder1": {
-      "quote": "Architecte de profession avec plus de 15 ans d'expérience dans la conception et le développement de projets, en particulier dans le domaine du tourisme et de l'immobilier.",
+      "quote": "Architecte, il possède une vaste expérience en conception architecturale, en élaboration de plans d'affaires et en développement de projets immobiliers touristiques. Il est cofondateur et directeur de Bigentik Group, une entreprise de construction et de développement basée à Las Terrenas, dans la province de Samaná. À ce titre, il participe à la définition du concept des projets, à leur planification et au suivi de leur exécution. Son parcours académique comprend des études suivies tant en République dominicaine qu'à l'étranger. Outre l'architecture, il a étudié l'architecture du paysage à Athens, en Géorgie (États-Unis). Sa formation en gestion d'entreprise et en leadership numérique inclut un MBA obtenu à la CEREM Business School, en Espagne, ainsi que le programme « Chief Digital Officer » (CDO) du Massachusetts Institute of Technology (MIT). Son parcours professionnel est étroitement lié au développement touristique et immobilier de Las Terrenas. Parmi les projets qu'il a menés avec l'équipe de Bigentik Group, on peut citer Nicole Aparthotel, Luxury Hill, Sol de Arena et Xiwara. Dans son travail, il accorde une attention particulière à l'interaction entre la conception et l'environnement, à la qualité des finitions et au respect des engagements pris envers les clients. Sa vision entrepreneuriale intègre la prise en compte de l'impact de chaque projet sur la communauté locale. Au sein de Bigentik Group, il favorise le recours à des professionnels et fournisseurs locaux, la création d'emplois de qualité et l'établissement de relations durables avec les clients et les collaborateurs.",
       "name": "Nicolás Benjamín",
       "role": "Cofondateur"
     },

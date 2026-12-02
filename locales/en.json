@@ -137,10 +137,12 @@
     },
     "founders": {
       "subtitle": "Leadership",
-      "title": "Founders"
+      "title": "Founders",
+      "read_more": "Read more",
+      "read_less": "Read less"
     },
     "founder1": {
-      "quote": "Architect by profession with more than 15 years of experience in the design and development of projects, especially tourism and real estate.",
+      "quote": "He is an architect with extensive experience in architectural design, business plan development, and the creation of tourism-related real estate projects. He is a co-founder and manager of Bigentik Group, a construction and development firm based in Las Terrenas, Samaná. In this role, he is involved in defining project concepts, planning, and overseeing execution. His academic background includes studies both within and outside the Dominican Republic. In addition to his architecture degree, he studied landscape architecture in Athens, Georgia, USA. His training in business management and digital leadership includes an MBA from CEREM Business School in Spain, as well as the Chief Digital Officer (CDO) program at the Massachusetts Institute of Technology (MIT). His professional career is closely linked to tourism and real estate development in Las Terrenas. Projects he has spearheaded alongside the Bigentik Group team include Nicole Aparthotel, Luxury Hill, Sol de Arena, and Xiwara. In his work, he places special emphasis on the relationship between design and the surrounding environment, the quality of finishes, and the fulfillment of commitments made to clients. His business vision incorporates the impact each project has on the local community. Through Bigentik Group, he promotes the involvement of local professionals and suppliers, the creation of high-quality jobs, and the cultivation of long-term relationships with clients and collaborators. ",
       "name": "Nicolás Benjamín",
       "role": "Cofounder"
     },
